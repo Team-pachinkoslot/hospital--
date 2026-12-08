@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b111a;
+  color: #e1e9f3;
+  font: 15px system-ui, sans-serif;
+}
+
+aside {
+  position: fixed;
+  width: 220px;
+  inset: 0 auto 0 0;
+  background: #111b28;
+  padding: 26px 18px;
+  border-right: 1px solid #263343;
+}
+
+h2 {
+  color: #63e6b5;
+  letter-spacing: 2px;
+}
+
+small,
+p {
+  color: #9aabba;
+  line-height: 1.7;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  border: 1px solid #344657;
+  border-radius: 7px;
+  padding: 10px;
+  background: #182635;
+  color: #e1e9f3;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #63e6b5;
+}
+
+nav button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 10px 0;
+}
+
+main {
+  margin-left: 220px;
+  padding: 36px;
+  max-width: 1300px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero,
+.tile,
+article {
+  background: #131f2d;
+  border: 1px solid #263747;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.hero {
+  background: linear-gradient(110deg, #17362f, #131f2d);
+  margin: 22px 0;
+}
+
+.stats,
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 30px;
+  color: #63e6b5;
+}
+
+.cards {
+  margin-top: 18px;
+}
+
+.tile h3 {
+  margin: 10px 0;
+}
+
+.glyph {
+  font-size: 32px;
+  color: #63e6b5;
+  background: #1a3039;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.easy {
+  color: #63e6b5;
+}
+
+.medium {
+  color: #f6c76b;
+}
+
+.hard {
+  color: #ff8585;
+}
+
+.primary {
+  background: #63e6b5;
+  color: #10251d;
+  font-weight: bold;
+  border: 0;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #0b111a;
+  padding: 18px;
+  border-radius: 8px;
+  line-height: 1.8;
+}
+
+article {
+  margin-top: 18px;
+}
+
+.task {
+  margin: 18px 0;
+}
+
+.task input {
+  max-width: 100%;
+  margin: 8px 8px 8px 0;
+}
+
+.muted {
+  color: #9aabba;
+}
+
+.ok {
+  color: #63e6b5;
+}
+
+.bad {
+  color: #ff8585;
+}
+
+@media (max-width: 760px) {
+  aside {
+    position: static;
+    width: auto;
+  }
+
+  nav {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  nav button {
+    width: auto;
+  }
+
+  main {
+    margin: 0;
+    padding: 16px;
+  }
+
+  .cards,
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
